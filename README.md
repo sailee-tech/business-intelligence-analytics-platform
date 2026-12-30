@@ -129,4 +129,3 @@ These are investigation prompts, not pre-written conclusions. Derive final insig
 - No native `.pbix` file is included; Power BI Desktop is required to build and save the interactive report.
 - Future improvements: larger data volume, row-level security, incremental refresh and scheduled refresh.
 
-**Portfolio project:** Business Intelligence & Data Analytics Platform
