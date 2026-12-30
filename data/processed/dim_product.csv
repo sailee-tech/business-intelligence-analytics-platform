@@ -1,0 +1,9 @@
+product_id,product_name,category,unit_cost,standard_price
+P01,Wireless Headphones,Electronics,55,89
+P02,Smart Watch,Electronics,92,149
+P03,Laptop Stand,Accessories,18,39
+P04,Travel Backpack,Accessories,32,69
+P05,Coffee Maker,Home,48,79
+P06,Desk Lamp,Home,21,45
+P07,Running Shoes,Sports,44,85
+P08,Yoga Mat,Sports,12,29
